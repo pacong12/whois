@@ -1,0 +1,10 @@
+{
+  "name": "goton",
+  "label": "goton: Limit Orders (previous)",
+  "riskFactors": [
+    {
+      "type": "deprecated",
+      "source": "whois"
+    }
+  ]
+}
